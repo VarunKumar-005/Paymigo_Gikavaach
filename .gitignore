@@ -1,0 +1,53 @@
+# IDE / Editor
+.vscode/
+.idea/
+.gemini/
+.kiro/
+*.swp
+*.swo
+.DS_Store
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+
+# Frontend (Vite/React)
+Paymigo_Frontend/web/dist/
+Paymigo_Frontend/web/node_modules/
+Paymigo_Frontend/web/.env
+Paymigo_Frontend/web/.env.local
+Paymigo_Frontend/web/.env.development.local
+Paymigo_Frontend/web/.env.test.local
+Paymigo_Frontend/web/.env.production.local
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/prisma/migrations/
+backend/generated/
+
+# Python / ML Services
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/venv/
+**/env/
+**/.env
+ml-services/ML-Service/venv/
+ml-services/ML-Service/scaler.pkl
+ml-services/ML-Service/kmeans_model.pkl
+ml-services/ML-Service/zone_clustered_output.csv
+
+# Build and Temp
+dist/
+build/
+out/
+*.log
+temp/
+tmp/
