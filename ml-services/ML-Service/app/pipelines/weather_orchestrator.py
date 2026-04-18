@@ -12,8 +12,13 @@ from app.models.trigger_classifier.predict import predict_trigger
 
 router = APIRouter()
 
-OPENWEATHER_API_KEY = "a5879e4201cef04b43e67d4abf2ac307"
-ACCUWEATHER_API_KEY = "dummy_accuweather_key" # Placeholder till provided
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY")
+ACCUWEATHER_API_KEY = os.getenv("ACCUWEATHER_API_KEY")
 
 class WeatherDataOrchestrator:
     @staticmethod

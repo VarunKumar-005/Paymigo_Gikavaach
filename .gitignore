@@ -6,6 +6,7 @@
 *.swp
 *.swo
 .DS_Store
+Thumbs.db
 
 # Node.js
 node_modules/
@@ -16,19 +17,16 @@ yarn-error.log*
 .eslintcache
 
 # Frontend (Vite/React)
-Paymigo_Frontend/web/dist/
-Paymigo_Frontend/web/node_modules/
-Paymigo_Frontend/web/.env
-Paymigo_Frontend/web/.env.local
-Paymigo_Frontend/web/.env.development.local
-Paymigo_Frontend/web/.env.test.local
-Paymigo_Frontend/web/.env.production.local
+**/dist/
+**/build/
+**/node_modules/
+Paymigo_Frontend/web/build_output*.txt
 
 # Backend
 backend/node_modules/
-backend/.env
-backend/prisma/migrations/
 backend/generated/
+backend/config/firebase-service-account.json
+# Note: migrations are now tracked for consistency
 
 # Python / ML Services
 **/__pycache__/
@@ -38,16 +36,22 @@ backend/generated/
 **/.pytest_cache/
 **/venv/
 **/env/
-**/.env
-ml-services/ML-Service/venv/
 ml-services/ML-Service/scaler.pkl
 ml-services/ML-Service/kmeans_model.pkl
 ml-services/ML-Service/zone_clustered_output.csv
 
 # Build and Temp
-dist/
-build/
 out/
 *.log
 temp/
 tmp/
+
+# Databases
+*.sqlite
+*.db
+
+# Misc Secrets
+**/*.key
+**/service-account.json
+**/.env*
+!**/.env.example

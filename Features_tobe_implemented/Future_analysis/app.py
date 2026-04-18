@@ -93,8 +93,12 @@ async def get_forecast(scenario: str = "nominal", zone_id: int = 0):
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 # AI_Risk_Chat_agent Configuration
-RISK_AGENT_KEY = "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"
+RISK_AGENT_KEY = os.getenv("GROQ_API_KEY")
 RISK_AGENT_URL = "https://api.groq.com/openai/v1/chat/completions" # Abstraction endpoint
 
 @app.get("/api/chat")

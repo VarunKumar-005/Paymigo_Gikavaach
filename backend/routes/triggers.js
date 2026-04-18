@@ -12,7 +12,7 @@ const ZONE_COORDS = {
   'default': { lat: 12.9716, lon: 77.5946 }
 };
 
-const OPENWEATHER_API_KEY = 'a5879e4201cef04b43e67d4abf2ac307';
+const OPENWEATHER_API_KEY = process.env.OPENWEATHER_API_KEY;
 
 router.get('/', async (req, res) => {
   try {
